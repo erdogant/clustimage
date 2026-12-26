@@ -7,8 +7,6 @@
   </picture>
 </a>
 
-**Clustimage**
-
 *Cluster images, and bring them to life.*
 
 [![Python](https://img.shields.io/pypi/pyversions/clustimage)](https://img.shields.io/pypi/pyversions/clustimage)
