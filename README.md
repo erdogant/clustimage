@@ -1,9 +1,9 @@
 <div align="center">
 
-<a href="https://github.com/erdogant/pixmotion">
+<a href="https://github.com/erdogant/clustimage">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erdogant/clustimage/main/docs/figs/logo.png">
-    <img src="https://raw.githubusercontent.com/erdogant/clustimage/main/docs/figs/logo.png" alt="pixmotion" width="75">
+    <img src="https://raw.githubusercontent.com/erdogant/clustimage/main/docs/figs/logo.png" alt="clustimage logo" width="200">
   </picture>
 </a>
 
