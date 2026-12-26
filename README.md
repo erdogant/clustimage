@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-**Clusttext**
+**Clustimage**
 
 *Cluster images, and bring them to life.*
 
