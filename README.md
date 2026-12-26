@@ -1,4 +1,13 @@
-# clustimage
+<div align="center">
+
+<a href="https://github.com/erdogant/pixmotion">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erdogant/clustimage/main/docs/figs/logo.png">
+    <img src="https://raw.githubusercontent.com/erdogant/clustimage/main/docs/figs/logo.png" alt="pixmotion" width="75">
+  </picture>
+</a>
+
+**Cluster images, and bring them to life.**
 
 [![Python](https://img.shields.io/pypi/pyversions/clustimage)](https://img.shields.io/pypi/pyversions/clustimage)
 [![Pypi](https://img.shields.io/pypi/v/clustimage)](https://pypi.org/project/clustimage/)
@@ -15,12 +24,13 @@
 [![Colab](https://colab.research.google.com/assets/colab-badge.svg?logo=github%20sponsors)](https://erdogant.github.io/clustimage/pages/html/Documentation.html#colab-notebook)
 [![Donate](https://img.shields.io/badge/Support%20this%20project-grey.svg?logo=github%20sponsors)](https://erdogant.github.io/clustimage/pages/html/Documentation.html#)
 
-<div>
-<a href="https://erdogant.github.io/clustimage/"><img src="https://github.com/erdogant/clustimage/blob/main/docs/figs/logo.png" width="75" align="left" /></a>
 clustimage is a Python library to detect natural groups or clusters of images. Multiple steps are pipelined where images are processed, features extracted, and the clusters evaluated across the feature space.
 The optimal number of clusters is determined using methods such as *silhouette, dbindex, and derivatives* in combination with clustering methods, such as *agglomerative, kmeans, dbscan and hdbscan*.
 clustimage allows you to determine the most robust clustering by efficiently searching across the parameters and by evaluating the clusters.
-Besides clustering of images, the ``clustimage`` library can also find the most similar images for a new, unseen sample. ⭐️Star it if you like it⭐️
+Besides clustering of images, the ``clustimage`` library can also find the most similar images for a new, unseen sample. 
+
+⭐️Star it if you like it⭐️
+
 </div>
 
 ---
