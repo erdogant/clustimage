@@ -7,7 +7,9 @@
   </picture>
 </a>
 
-**Cluster images, and bring them to life.**
+**Clusttext**
+
+*Cluster images, and bring them to life.*
 
 [![Python](https://img.shields.io/pypi/pyversions/clustimage)](https://img.shields.io/pypi/pyversions/clustimage)
 [![Pypi](https://img.shields.io/pypi/v/clustimage)](https://pypi.org/project/clustimage/)
